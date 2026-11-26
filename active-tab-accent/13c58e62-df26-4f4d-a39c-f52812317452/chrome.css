@@ -1,0 +1,42 @@
+/* Active Tab Accent - Zen mod
+   Ajustes: mod.activetabaccent.color y mod.activetabaccent.radius */
+
+.tabbrowser-tab[selected]:not([zen-essential]),
+.tabbrowser-tab[visuallyselected]:not([zen-essential]) {
+  --activetabaccent: var(--mod-activetabaccent-color, #8b6cff);
+
+  /* Borde: el mismo color, algo más claro (12% de blanco) */
+  --activetabaccent-border: color-mix(in srgb, var(--activetabaccent) 90%, white);
+
+  /* Variables del borde nativo de Zen */
+  --tab-border-color: var(--activetabaccent-border);
+  --tab-border: 3px solid var(--activetabaccent-border);
+  --tab-outline-offset: -2px;
+
+  /* Radio: Zen lo lee de esta variable */
+  --border-radius-medium: var(--mod-activetabaccent-radius, 14px);
+}
+
+.tabbrowser-tab[selected]:not([zen-essential]) .tab-background,
+.tabbrowser-tab[visuallyselected]:not([zen-essential]) .tab-background {
+  /* El relleno sigue usando el color original */
+  background-color: color-mix(in srgb, var(--activetabaccent) 28%, transparent) !important;
+  background-image: none !important;
+  box-shadow: none !important;
+
+  /* Mismo outline nativo, solo recoloreado */
+  outline: 3px solid var(--activetabaccent-border) !important;
+  outline-offset: -2px !important;
+
+  corner-shape: round !important;
+  overflow: visible !important;
+}
+
+.tabbrowser-tab[selected]:not([zen-essential]) .tab-label {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.tabbrowser-tab:not([selected]):not([zen-essential]):hover .tab-background {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
