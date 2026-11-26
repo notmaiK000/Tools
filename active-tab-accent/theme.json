@@ -1,0 +1,14 @@
+{
+  "id": "13c58e62-df26-4f4d-a39c-f52812317452",
+  "name": "Active Tab Accent",
+  "description": "Colored fill and border for the active tab (essentials excluded), with a configurable accent color and corner radius.",
+  "homepage": "https://github.com/notmaiK000/Tools/tree/main/active-tab-accent",
+  "style": "https://raw.githubusercontent.com/notmaiK000/Tools/main/active-tab-accent/chrome.css",
+  "readme": "https://raw.githubusercontent.com/notmaiK000/Tools/main/active-tab-accent/readme.md",
+  "preferences": "https://raw.githubusercontent.com/notmaiK000/Tools/main/active-tab-accent/preferences.json",
+  "author": "notmaiK000",
+  "version": "1.0.0",
+  "tags": [],
+  "createdAt": "2026-11-26",
+  "updatedAt": "2026-11-26"
+}
